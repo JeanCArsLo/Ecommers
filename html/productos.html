@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda Online | Home</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="navbar-container"></div>
+    <main class="container">
+        <h2 class="section-title">Nuestros Productos</h2>
+
+        <div class="search-container">
+            <input type="text" id="input-busqueda" placeholder="Buscar por nombre...">
+            <select id="filtro-precio">
+                <option value="todos">Todos los precios</option>
+                <option value="bajo">Hasta $50</option>
+                <option value="alto">Más de $50</option>
+            </select>
+        </div>
+        
+        <div class="product-grid" id="grid-productos">
+            </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 MODASHOP - Todos los derechos reservados</p>
+    </footer>
+</body>
+
+<script src="/js/navbar.js"></script>
+<script src="/js/productos.js"></script>
